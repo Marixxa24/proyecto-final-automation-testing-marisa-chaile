@@ -51,5 +51,10 @@ class BasePage:
         except Exception:
             return False
 
+    def esperar_url(self, fragmento):
+        """Espera a que la URL contenga el fragmento (confirma que cambió la página)."""
+        logger.info("Esperando que la URL contenga '%s'", fragmento)
+        self.wait.until(EC.url_contains(fragmento))
+
     def url_actual(self):
         return self.driver.current_url

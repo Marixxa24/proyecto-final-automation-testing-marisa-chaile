@@ -31,3 +31,4 @@ class CartPage(BasePage):
 
     def ir_al_checkout(self):
         self.hacer_clic(self.BOTON_CHECKOUT)
+        self.esperar_url("checkout-step-one.html")

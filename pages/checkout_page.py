@@ -43,6 +43,7 @@ class CheckoutPage(BasePage):
 
     def finalizar_compra(self):
         self.hacer_clic(self.BOTON_FINALIZAR)
+        self.esperar_url("checkout-complete.html")
 
     def obtener_confirmacion(self):
         return self.obtener_texto(self.MENSAJE_CONFIRMACION)
