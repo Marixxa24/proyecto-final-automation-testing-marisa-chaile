@@ -38,6 +38,7 @@ proyecto-final-automation-testing-marisa-chaile/
 ├── utils/
 │   ├── driver_factory.py    # Crea el navegador (normal o headless)
 │   ├── api_client.py        # Cliente HTTP para JSONPlaceholder
+│   ├── validaciones.py      # Validaciones reutilizables: código HTTP, estructura y claves
 │   └── data_loader.py       # Lee datos desde CSV y JSON
 ├── data/
 │   ├── usuarios.csv         # Logins inválidos y su mensaje de error
@@ -65,15 +66,17 @@ Al ejecutar se generan (y no se suben al repo):
 | `test_carrito.py` | Agregar 1, 2 y 3 productos (desde JSON) y verificar el contador y el carrito · Quitar un producto |
 | `test_checkout.py` | Compra completa de punta a punta con 2 compradores · 3 checkouts con datos incompletos (negativos) |
 
-**API – JSONPlaceholder (7 casos)**
+**API – JSONPlaceholder (8 casos)**
 
 | Método | Caso |
 |---|---|
-| GET | Obtener un post y validar su estructura · Listar los 100 posts · Post inexistente → 404 |
+| GET | Obtener un post y validar estructura (`dict`) y contenido · Listar los 100 posts · Post inexistente → 404 · Endpoint inexistente → 404 |
 | POST | Crear un post → 201 con los datos enviados |
 | PUT | Actualizar un post → 200 |
 | DELETE | Eliminar un post → 200 |
 | Encadenado | Obtener un usuario y, con su `id`, pedir sus posts |
+
+Cada prueba de API valida el **código HTTP**, la **estructura** de la respuesta (`isinstance` con `dict` o `list`) y su **contenido**, usando las funciones de `utils/validaciones.py`.
 
 Cada prueba de UI abre su propio navegador, así que **las pruebas son independientes**: si una falla, no afecta a las demás.
 
