@@ -134,3 +134,4 @@ Cada funcionalidad se desarrolló en su propia rama y se fusionó en `main`:
 - `feature/pruebas-ui`: pruebas de interfaz y datos de prueba
 - `feature/pruebas-api`: pruebas de API REST
 - `feature/reportes-ci`: capturas, logging, reportes y GitHub Actions
+- `feature/validaciones-api`: validaciones reutilizables y logs detallados en las pruebas de API
