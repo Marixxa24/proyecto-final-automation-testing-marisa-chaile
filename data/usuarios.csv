@@ -1,0 +1,6 @@
+caso,usuario,password,error_esperado
+usuario_bloqueado,locked_out_user,secret_sauce,"Epic sadface: Sorry, this user has been locked out."
+password_incorrecta,standard_user,clave_mal,Epic sadface: Username and password do not match any user in this service
+usuario_inexistente,usuario_falso,secret_sauce,Epic sadface: Username and password do not match any user in this service
+sin_usuario,,secret_sauce,Epic sadface: Username is required
+sin_password,standard_user,,Epic sadface: Password is required

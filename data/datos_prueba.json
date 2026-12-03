@@ -1,0 +1,34 @@
+{
+  "usuario_valido": {
+    "usuario": "standard_user",
+    "password": "secret_sauce"
+  },
+  "carritos": [
+    {
+      "caso": "un_producto",
+      "productos": ["Sauce Labs Backpack"]
+    },
+    {
+      "caso": "dos_productos",
+      "productos": ["Sauce Labs Bike Light", "Sauce Labs Bolt T-Shirt"]
+    },
+    {
+      "caso": "tres_productos",
+      "productos": ["Sauce Labs Fleece Jacket", "Sauce Labs Onesie", "Test.allTheThings() T-Shirt (Red)"]
+    }
+  ],
+  "compradores": [
+    {"caso": "comprador_argentino", "nombre": "Marisa", "apellido": "Chaile", "codigo_postal": "5300"},
+    {"caso": "comprador_extranjero", "nombre": "Ana", "apellido": "Pérez", "codigo_postal": "10001"}
+  ],
+  "checkout_incompleto": [
+    {"caso": "sin_nombre", "nombre": "", "apellido": "Chaile", "codigo_postal": "5300", "error_esperado": "Error: First Name is required"},
+    {"caso": "sin_apellido", "nombre": "Marisa", "apellido": "", "codigo_postal": "5300", "error_esperado": "Error: Last Name is required"},
+    {"caso": "sin_codigo_postal", "nombre": "Marisa", "apellido": "Chaile", "codigo_postal": "", "error_esperado": "Error: Postal Code is required"}
+  ],
+  "nuevo_post": {
+    "title": "Proyecto final Automation Testing",
+    "body": "Post creado desde las pruebas automatizadas de API",
+    "userId": 1
+  }
+}
