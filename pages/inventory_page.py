@@ -54,3 +54,4 @@ class InventoryPage(BasePage):
 
     def ir_al_carrito(self):
         self.hacer_clic(self.LINK_CARRITO)
+        self.esperar_url("cart.html")

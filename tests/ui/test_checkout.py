@@ -24,6 +24,7 @@ def _llegar_al_checkout(inventario, producto="Sauce Labs Backpack"):
 def test_compra_completa(sesion_iniciada, comprador):
     checkout = _llegar_al_checkout(sesion_iniciada)
     checkout.completar_datos(comprador["nombre"], comprador["apellido"], comprador["codigo_postal"])
+    checkout.esperar_url("checkout-step-two.html")
 
     assert checkout.obtener_titulo() == "Checkout: Overview"
     assert checkout.obtener_total().startswith("Total: $")
